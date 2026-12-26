@@ -1,0 +1,95 @@
+[
+  {
+    "title": "Decision time",
+    "expected": "0 fills / 0 updates",
+    "input": {
+      "now": 20,
+      "received": 29,
+      "skipped": [
+        0
+      ],
+      "missing": []
+    }
+  },
+  {
+    "title": "Delayed fill",
+    "expected": "90 fills / 0 updates",
+    "input": {
+      "now": 21,
+      "received": 29,
+      "skipped": [
+        0
+      ],
+      "missing": []
+    }
+  },
+  {
+    "title": "Outcome ends",
+    "expected": "90 fills / 0 updates",
+    "input": {
+      "now": 27,
+      "received": 29,
+      "skipped": [
+        0
+      ],
+      "missing": []
+    }
+  },
+  {
+    "title": "Input arrives",
+    "expected": "90 fills / 100 updates",
+    "input": {
+      "now": 29,
+      "received": 29,
+      "skipped": [
+        0
+      ],
+      "missing": []
+    }
+  },
+  {
+    "title": "Missing symbol",
+    "expected": "81 fills / 90 updates",
+    "input": {
+      "now": 29,
+      "received": 29,
+      "skipped": [
+        0
+      ],
+      "missing": [
+        1
+      ]
+    }
+  },
+  {
+    "title": "Everyone skips",
+    "expected": "0 fills / 100 updates",
+    "input": {
+      "now": 30,
+      "received": 29,
+      "skipped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "missing": []
+    }
+  },
+  {
+    "title": "All participate",
+    "expected": "100 fills / 100 updates",
+    "input": {
+      "now": 30,
+      "received": 29,
+      "skipped": [],
+      "missing": []
+    }
+  }
+]
