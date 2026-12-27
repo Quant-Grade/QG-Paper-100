@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 292" width="760" height="292" role="img"><title>PAPER 100    /    One synthetic decision cycle</title><rect width="760" height="292" rx="14" fill="#091725"/>
+<path d="M475 48 Q570 58 630 4 T765 8" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 53 Q570 63 630 9 T765 13" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 58 Q570 68 630 14 T765 18" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 63 Q570 73 630 19 T765 23" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 68 Q570 78 630 24 T765 28" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 73 Q570 83 630 29 T765 33" fill="none" stroke="#183444" stroke-width="1.4"/>
+<path d="M475 78 Q570 88 630 34 T765 38" fill="none" stroke="#183444" stroke-width="1.4"/>
+<text x="25" y="39" fill="#ffe6bf" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700">PAPER 100    /    One synthetic decision cycle</text>
+<line x1="25" y1="60" x2="735" y2="60" stroke="#39546a" stroke-width="2"/>
+<text x="26" y="102" fill="#aed0e3" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="500">Minute</text>
+<text x="26" y="197" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="500">Fills</text>
+<text x="26" y="242" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="500">Updates</text>
+<text x="203" y="104" fill="#ffe6bf" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700">20</text>
+<text x="203" y="142" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="500">Decision</text>
+<text x="154" y="197" fill="#ffac61" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-weight="700">0</text>
+<line x1="167" y1="183" x2="167" y2="198" stroke="#395369" stroke-width="7"/>
+<line x1="177" y1="183" x2="177" y2="198" stroke="#395369" stroke-width="7"/>
+<line x1="187" y1="183" x2="187" y2="198" stroke="#395369" stroke-width="7"/>
+<line x1="197" y1="183" x2="197" y2="198" stroke="#395369" stroke-width="7"/>
+<line x1="207" y1="183" x2="207" y2="198" stroke="#395369" stroke-width="7"/>
+<line x1="217" y1="183" x2="217" y2="198" stroke="#395369" stroke-width="7"/>
+<line x1="227" y1="183" x2="227" y2="198" stroke="#395369" stroke-width="7"/>
+<line x1="237" y1="183" x2="237" y2="198" stroke="#395369" stroke-width="7"/>
+<line x1="247" y1="183" x2="247" y2="198" stroke="#395369" stroke-width="7"/>
+<line x1="257" y1="183" x2="257" y2="198" stroke="#395369" stroke-width="7"/>
+<text x="154" y="242" fill="#68e0c8" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-weight="700">0</text>
+<line x1="167" y1="228" x2="167" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="177" y1="228" x2="177" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="187" y1="228" x2="187" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="197" y1="228" x2="197" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="207" y1="228" x2="207" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="217" y1="228" x2="217" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="227" y1="228" x2="227" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="237" y1="228" x2="237" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="247" y1="228" x2="247" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="257" y1="228" x2="257" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="242" y1="95" x2="319" y2="95" stroke="#aed0e3" stroke-width="2"/>
+<path d="M309 89l10 6 -10 6" fill="none" stroke="#aed0e3" stroke-width="2"/>
+<text x="358" y="104" fill="#ffe6bf" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700">21</text>
+<text x="358" y="142" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="500">Entry</text>
+<text x="309" y="197" fill="#ffac61" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-weight="700">90</text>
+<line x1="322" y1="183" x2="322" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="332" y1="183" x2="332" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="342" y1="183" x2="342" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="352" y1="183" x2="352" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="362" y1="183" x2="362" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="372" y1="183" x2="372" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="382" y1="183" x2="382" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="392" y1="183" x2="392" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="402" y1="183" x2="402" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="412" y1="183" x2="412" y2="198" stroke="#395369" stroke-width="7"/>
+<text x="309" y="242" fill="#68e0c8" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-weight="700">0</text>
+<line x1="322" y1="228" x2="322" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="332" y1="228" x2="332" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="342" y1="228" x2="342" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="352" y1="228" x2="352" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="362" y1="228" x2="362" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="372" y1="228" x2="372" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="382" y1="228" x2="382" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="392" y1="228" x2="392" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="402" y1="228" x2="402" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="412" y1="228" x2="412" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="397" y1="95" x2="474" y2="95" stroke="#aed0e3" stroke-width="2"/>
+<path d="M464 89l10 6 -10 6" fill="none" stroke="#aed0e3" stroke-width="2"/>
+<text x="513" y="104" fill="#ffe6bf" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700">27</text>
+<text x="513" y="142" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="500">Outcome</text>
+<text x="464" y="197" fill="#ffac61" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-weight="700">90</text>
+<line x1="477" y1="183" x2="477" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="487" y1="183" x2="487" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="497" y1="183" x2="497" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="507" y1="183" x2="507" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="517" y1="183" x2="517" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="527" y1="183" x2="527" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="537" y1="183" x2="537" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="547" y1="183" x2="547" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="557" y1="183" x2="557" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="567" y1="183" x2="567" y2="198" stroke="#395369" stroke-width="7"/>
+<text x="464" y="242" fill="#68e0c8" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-weight="700">0</text>
+<line x1="477" y1="228" x2="477" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="487" y1="228" x2="487" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="497" y1="228" x2="497" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="507" y1="228" x2="507" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="517" y1="228" x2="517" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="527" y1="228" x2="527" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="537" y1="228" x2="537" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="547" y1="228" x2="547" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="557" y1="228" x2="557" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="567" y1="228" x2="567" y2="243" stroke="#395369" stroke-width="7"/>
+<line x1="552" y1="95" x2="629" y2="95" stroke="#aed0e3" stroke-width="2"/>
+<path d="M619 89l10 6 -10 6" fill="none" stroke="#aed0e3" stroke-width="2"/>
+<text x="668" y="104" fill="#ffe6bf" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700">29</text>
+<text x="668" y="142" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="500">Received</text>
+<text x="619" y="197" fill="#ffac61" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-weight="700">90</text>
+<line x1="632" y1="183" x2="632" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="642" y1="183" x2="642" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="652" y1="183" x2="652" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="662" y1="183" x2="662" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="672" y1="183" x2="672" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="682" y1="183" x2="682" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="692" y1="183" x2="692" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="702" y1="183" x2="702" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="712" y1="183" x2="712" y2="198" stroke="#ffac61" stroke-width="7"/>
+<line x1="722" y1="183" x2="722" y2="198" stroke="#395369" stroke-width="7"/>
+<text x="619" y="242" fill="#68e0c8" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-weight="700">100</text>
+<line x1="632" y1="228" x2="632" y2="243" stroke="#68e0c8" stroke-width="7"/>
+<line x1="642" y1="228" x2="642" y2="243" stroke="#68e0c8" stroke-width="7"/>
+<line x1="652" y1="228" x2="652" y2="243" stroke="#68e0c8" stroke-width="7"/>
+<line x1="662" y1="228" x2="662" y2="243" stroke="#68e0c8" stroke-width="7"/>
+<line x1="672" y1="228" x2="672" y2="243" stroke="#68e0c8" stroke-width="7"/>
+<line x1="682" y1="228" x2="682" y2="243" stroke="#68e0c8" stroke-width="7"/>
+<line x1="692" y1="228" x2="692" y2="243" stroke="#68e0c8" stroke-width="7"/>
+<line x1="702" y1="228" x2="702" y2="243" stroke="#68e0c8" stroke-width="7"/>
+<line x1="712" y1="228" x2="712" y2="243" stroke="#68e0c8" stroke-width="7"/>
+<line x1="722" y1="228" x2="722" y2="243" stroke="#68e0c8" stroke-width="7"/>
+<text x="735" y="277" fill="#aed0e3" text-anchor="end" font-family="Arial, sans-serif" font-size="17" font-weight="500">Each mark represents ten accounts.</text>
+</svg>
