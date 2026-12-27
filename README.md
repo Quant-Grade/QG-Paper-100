@@ -10,13 +10,15 @@ I wanted to run a hundred small experiments side by side without letting one pol
 
 Ten instruments each have ten numerical learners. An account owns its model statistics, cash and pending decisions. Waiting for the receipt makes the simulation slower to learn than an idealized replay with every observation already on disk.
 
-![Minute 20 decision, 21 entry, 27 outcome and 29 receipt. Ninety fills precede one hundred eligible updates.](docs/decision.svg)
+![From minute 27 to 29, fills stay at 90. Eligible updates rise from zero to 100 when the outcome arrives.](docs/decision.svg)
 
-**Historical replay and separate forward trial · synthetic clock.** The public counter models timing and eligibility. Training, private data and strategy rules stay outside this repository.
+**Offline exercise.** At minute 27 the outcome exists. It arrives at minute 29. All 100 accounts then qualify for an update, including the ten that skipped the trade. The [counter](demo.py) measures eligibility without training a model.
 
-## Four times matter
+## How the research simulator keeps time
 
 At a decision point the replay filters observations by their availability. A simulated entry is delayed until the next eligible minute. An outcome matures later. The model can update only when the final observation and its receipt are available. A clean chart downloaded after the fact can disguise how long that last step took.
+
+### Historical replay
 
 A separate verifier checks decisions, timestamps, costs and account state. Across the 100 accounts the historical replay contained 412,342 decisions and 11,170 simulated fills. Ninety-nine accounts traded. Twelve finished positive after the modeled costs. All ten mechanism groups were negative in aggregate. The verifier can check accounting consistency without establishing that every feature choice was sound.
 
@@ -29,17 +31,17 @@ A separate verifier checks decisions, timestamps, costs and account state. Acros
 
 </details>
 
-## A different test going forward
+### Forward trial · December 7–8, 2026
 
-A separate December 7–8, 2026 prospective exercise carried over learned state while resetting simulated funds. It recorded 97 settled observations and three missing contexts, with zero trades. That checks parts of the recording path. It adds no evidence about realized fills. Funding and real order-book impact remain outside this simulation.
+A separate prospective exercise carried over learned state while resetting simulated funds. It recorded 97 settled observations and three missing contexts, with zero trades. That checks parts of the recording path. It adds no evidence about realized fills. Funding and real order-book impact remain outside this simulation.
 
-## Advance the clock
+## Advance the synthetic clock
 
-Save [demo.html](demo.html) with **Download raw file** and open it locally. The browser compares 7 synthetic scenarios evaluated by the [Python model](demo.py). Use **Inspect the sample input** to see the values behind each decision.
+Save [demo.html](demo.html) with **Download raw file** and open it locally. Choose **Inspect the sample input** to compare the saved cases with the [Python exercise](demo.py).
 
 ![Decision time — 0 fills / 0 updates](art/first.svg)
 
-Advance the clock from decision time through the simulated fill and the arrival of the outcome. Compare the number of updates with the number of positions. A skipped position can still teach a policy something.
+Try **Everyone skips**. All 100 outcomes still qualify. Then try **Missing symbol**. Ten accounts lack the information they need to update.
 
 ![Delayed fill — 90 fills / 0 updates](art/compare.svg)
 
@@ -54,8 +56,6 @@ Advance the clock from decision time through the simulated fill and the arrival 
 | All participate | 100 fills / 100 updates |
 
 The exercise models a single decision per account, with synthetic labels and a fixed illustrative cost. It demonstrates bookkeeping and timing without training a predictive model.
-
-**Look closer.** At minute 27 the outcome exists. Move the clock to 29 without changing prices. The extra two minutes change eligibility for every account, including the ten that skipped entry.
 
 ### Run locally
 
